@@ -1,0 +1,7 @@
+/* Home Page Styles */
+
+.home-page {
+  flex: 1;
+  min-height: calc(100vh - 200px);
+  background-color: var(--color-bg);
+}

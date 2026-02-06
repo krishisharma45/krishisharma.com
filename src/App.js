@@ -1,15 +1,24 @@
 import './styles.css';
-import Nav from './components/Nav';
-import ReactRouter from './components/ReactRouter';
+import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import Header from './components/Header';
 import Footer from './components/Footer';
-
+import Home from './pages/Home';
+import Artwork from './pages/Artwork';
+import About from './pages/About';
+import Contact from './pages/Contact';
 
 function App() {
   return (
-    <>
-      <ReactRouter/>
-      <Footer/>
-    </>  
+    <BrowserRouter>
+      <Header />
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/artwork" element={<Artwork />} />
+        <Route path="/about" element={<About />} />
+        <Route path="/contact" element={<Contact />} />
+      </Routes>
+      <Footer />
+    </BrowserRouter>
   );
 }
 

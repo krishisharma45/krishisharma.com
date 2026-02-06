@@ -1,0 +1,54 @@
+/* Typography System */
+
+/* Import Fira Sans from Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Fira+Sans:wght@300;400;500;600;700&display=swap');
+
+body {
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.6;
+  font-weight: 400;
+}
+
+h1 {
+  font-family: var(--font-heading);
+  font-size: 2.5rem;
+  line-height: 1.2;
+  margin-bottom: calc(var(--spacing-unit) * 1.5);
+  font-weight: 600;
+}
+
+h2 {
+  font-family: var(--font-heading);
+  font-size: 2rem;
+  line-height: 1.3;
+  margin-bottom: var(--spacing-unit);
+  font-weight: 600;
+}
+
+h3 {
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  line-height: 1.4;
+  margin-bottom: var(--spacing-unit);
+  font-weight: 500;
+}
+
+p {
+  margin-bottom: var(--spacing-unit);
+}
+
+/* Responsive Typography */
+@media (max-width: 767px) {
+  h1 {
+    font-size: 2rem;
+  }
+
+  h2 {
+    font-size: 1.75rem;
+  }
+
+  h3 {
+    font-size: 1.25rem;
+  }
+}
