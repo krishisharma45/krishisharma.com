@@ -1,0 +1,23 @@
+/* Footer Styles */
+
+.footer {
+  padding: calc(var(--spacing-unit) * 2);
+  text-align: center;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  opacity: 0.7;
+  font-weight: 400;
+}
+
+.footer p {
+  margin: 0;
+}
+
+@media (max-width: 767px) {
+  .footer {
+    padding: var(--spacing-unit);
+    font-size: 0.85rem;
+  }
+}

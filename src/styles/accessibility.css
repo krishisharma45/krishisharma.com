@@ -1,0 +1,70 @@
+/* Accessibility Styles */
+
+/* Focus States for Keyboard Navigation */
+a:focus-visible,
+button:focus-visible,
+.gallery-card:focus-visible,
+.nav-link:focus-visible,
+.cta-link:focus-visible,
+.contact-link:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 4px;
+}
+
+/* High Contrast for Interactive Elements */
+button,
+.nav-link,
+.cta-link,
+.contact-link {
+  position: relative;
+}
+
+/* Skip to main content link for screen readers */
+.skip-link {
+  position: absolute;
+  top: -40px;
+  left: 0;
+  background: var(--color-text);
+  color: var(--color-bg);
+  padding: 8px;
+  text-decoration: none;
+  z-index: 100;
+}
+
+.skip-link:focus {
+  top: 0;
+}
+
+/* Ensure clickable areas are large enough */
+button,
+a {
+  min-width: 44px;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Screen reader only text */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+  .gallery-card {
+    border: 1px solid var(--color-text);
+  }
+
+  .card-overlay {
+    background: rgba(0, 0, 0, 1);
+  }
+}

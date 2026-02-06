@@ -1,0 +1,125 @@
+/* Image Modal Styles */
+
+.image-modal {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  padding: calc(var(--spacing-unit) * 4);
+  gap: calc(var(--spacing-unit) * 2);
+}
+
+.image-container {
+  max-width: 90vw;
+  max-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: calc(var(--spacing-unit) * 1.5);
+}
+
+.image-container img {
+  max-width: 100%;
+  max-height: 80vh;
+  object-fit: contain;
+  animation: imageSlideIn var(--transition-normal);
+}
+
+@keyframes imageSlideIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.image-info {
+  text-align: center;
+  color: var(--color-text);
+}
+
+.image-title {
+  font-family: var(--font-heading);
+  font-size: 1.75rem;
+  margin-bottom: 0.5rem;
+  text-transform: lowercase;
+  font-weight: 500;
+}
+
+.image-date {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  opacity: 0.8;
+  margin: 0;
+  font-weight: 400;
+}
+
+/* Navigation Buttons */
+.modal-nav-btn {
+  background: none;
+  border: none;
+  color: var(--color-text);
+  font-size: 4rem;
+  cursor: pointer;
+  padding: var(--spacing-unit);
+  transition: opacity var(--transition-fast);
+  user-select: none;
+  line-height: 1;
+}
+
+.modal-nav-btn:hover {
+  opacity: 0.7;
+}
+
+.modal-nav-btn.prev {
+  margin-right: auto;
+}
+
+.modal-nav-btn.next {
+  margin-left: auto;
+}
+
+/* Mobile adjustments */
+@media (max-width: 767px) {
+  .image-modal {
+    padding: calc(var(--spacing-unit) * 2);
+    gap: var(--spacing-unit);
+  }
+
+  .image-container {
+    max-width: 95vw;
+    max-height: 85vh;
+  }
+
+  .image-container img {
+    max-height: 70vh;
+  }
+
+  .image-title {
+    font-size: 1.25rem;
+  }
+
+  .image-date {
+    font-size: 0.9rem;
+  }
+
+  .modal-nav-btn {
+    font-size: 2.5rem;
+    padding: 0.5rem;
+  }
+}
+
+/* Tablet adjustments */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .image-title {
+    font-size: 1.5rem;
+  }
+
+  .modal-nav-btn {
+    font-size: 3rem;
+  }
+}
